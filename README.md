@@ -2,25 +2,38 @@
 
 ### Turn your SCP: Secret Laboratory server into a real roleplay experience.
 
-**ConfinementRP** is an all-in-one plugin for servers running [EXILED](https://github.com/ExMod-Team/EXILED). SCPs wait locked in their chambers until someone opens the wrong door. The Plague Doctor can speak to his victims before he cures them. And you create your own roles, commands and Discord bot, all in simple config files, **without writing a single line of code**.
+**ConfinementRP** is an all-in-one plugin for servers running [EXILED](https://github.com/ExMod-Team/EXILED). The Plague Doctor can speak to his victims before he cures them, and you create your own roles, commands and Discord bot, all in simple config files, **without writing a single line of code**.
+
+It comes in **two versions**: one for **classic RP** and one for **DarkRP**.
 
 ---
 
-## 🎭 Choose your edition
+## 🎭 Two versions: which one do you need?
 
-| | 🏙️ **DarkRP** | 🚨 **Containment Breach** |
+> ### 👉 You only need ONE `.dll`, not both!
+> Every zip contains both versions so you can choose. Pick the one that fits your server and ignore the other.
+
+### 🚨 Containment Breach: for classic RP
+The round plays **like the normal game**: SCPs spawn at the start, Tesla gates work as usual. You simply get all the extra features listed below.
+**Choose it if** you want to improve your server without changing how a round works.
+
+### 🏙️ DarkRP: for DarkRP servers
+The round **starts calm**. SCPs are not on the map yet: they wait until someone opens their containment door. Roleplay comes first, and the breach happens because of the players.
+**Choose it if** your players live a story before the chaos begins.
+
+### The differences at a glance
+
+| | 🚨 **Containment Breach** (classic RP) | 🏙️ **DarkRP** |
 |---|---|---|
-| **Made for** | Roleplay servers | Servers close to the base game |
-| **SCPs** | Wait in containment until their door is opened | Spawn as in the normal game |
-| **Tesla gates** | Off at first, back on with the first reinforcement wave or the first freed SCP | Normal |
-| **Decontamination** | The MTF Captain can launch it | Same command available, off by default |
-| **All other features** | ✅ | ✅ |
-
-> Install **only one** of the two editions.
+| **SCPs** | Spawn at the start, as in the normal game | Wait until a player or SCP-079 opens their containment door (from 5 players, configurable) |
+| **Tesla gates** | Normal | Off at first, back on with the first reinforcement wave or the first freed SCP |
+| **Reinforcements** | Normal | Come back as Class-D until an SCP is freed |
+| **Decontamination by the MTF Captain** | Off by default, can be turned on | On |
+| **All the features below** | ✅ | ✅ |
 
 ---
 
-## ✨ Features
+## ✨ Features (in both versions)
 
 ### 🧟 SCPs
 - **SCP-049 proximity voice**: press **Alt** to talk to nearby humans with your usual voice key. Press it again to go back to SCP chat. You choose the distance, and which other SCPs can do it.
@@ -55,17 +68,20 @@ Connect your own bot to show the player count, answer `/joueurs` (players online
 
 | Your server | File to take |
 |---|---|
-| **SCP:SL 14.2** with EXILED 9 | `ConfinementRP-v1.0.0-EXILED-9.zip` |
-| **SCP:SL 15.0** with EXILED 10 | `ConfinementRP-v1.0.0-EXILED-10.zip` |
+| **SCP:SL 14.2** (normal version) with EXILED 9 | `ConfinementRP-v1.0.0-EXILED-9.zip` |
+| **SCP:SL 15.0** (⚠️ **public beta only**) with EXILED 10 | `ConfinementRP-v1.0.0-EXILED-10.zip` |
+
+> ⚠️ **EXILED 10 only works on the SCP:SL public beta (15.0).** If your server is not on the `public-beta` branch, take the **EXILED 9** file. The beta is still changing, so a game update may break the plugin until a new version is released.
 
 ➡️ **[Go to the Releases page](https://github.com/LeDrFou-SCP/ConfinementRP/releases)**
 
 ## 🚀 Installation
 
-1. Open the zip, then the `ConfinementRP` folder, and choose `DarkRP` or `Containment Breach`.
-2. Put its `ConfinementRP.dll` in `EXILED/Plugins/`.
-3. Restart your server. The config files are created automatically in `EXILED/Configs/`, one file per feature.
-4. Change what you want, then type `rpconfig reload` in Remote Admin. No restart needed.
+1. Open the zip, then the `ConfinementRP` folder.
+2. Choose **one** folder: `Containment Breach` (classic RP) **or** `DarkRP`.
+3. Put its `ConfinementRP.dll` in `EXILED/Plugins/`. That is the only file you need.
+4. Restart your server. The config files are created automatically in `EXILED/Configs/`, one file per feature.
+5. Change what you want, then type `rpconfig reload` in Remote Admin. No restart needed.
 
 ## 🔑 Main admin commands
 
